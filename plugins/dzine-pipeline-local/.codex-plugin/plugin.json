@@ -4,12 +4,11 @@
   "description": "Use Dzine projects, canvases, assets, and generation tools.",
   "mcpServers": "./.mcp.json",
   "skills": "./skills/",
-  "onboardingSkill": "./skills/dzine-authentication/SKILL.md",
   "interface": {
     "displayName": "Dzine Pipeline Local",
     "shortDescription": "Connect to Dzine Pipeline on this device.",
     "defaultPrompt": [
-      "Use Dzine Pipeline Local to list my current projects and help me find a canvas."
+      "Use Dzine Pipeline Local to show my current Dzine account information with get_account."
     ]
   }
 }

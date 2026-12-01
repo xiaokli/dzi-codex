@@ -1,6 +1,6 @@
 ---
 name: dzine-authentication
-description: Connect Dzine Pipeline Local during plugin setup, or recover when its MCP connection has a missing, expired, revoked, or rejected token or a tool reports an explicit authentication failure.
+description: Connect Dzine Pipeline Local on first use, or recover when its MCP connection has a missing, expired, revoked, or rejected token or a tool reports an explicit authentication failure.
 ---
 
 # Dzine Pipeline Local authentication
@@ -13,7 +13,7 @@ Use the host's connection/authentication action for this plugin when credentials
 2. Open the Dzine Pipeline Local connection in Codex and start a fresh authorization.
 3. Let the host open the authorization URL and follow the service's redirect to the Dzine consent page. Ask the user to sign into Dzine and select Allow.
 4. Let the authorization service complete the host-provided callback and token exchange. Keep tokens out of chat messages, prompts, plugin files, and custom deep-link query parameters.
-5. After the host confirms connection, verify access with `list_projects`. Resume the user's original task when this succeeds.
+5. After the host confirms connection, verify access with `get_account`. Resume the user's original task when this succeeds.
 
 Treat HTTP 403 or project/canvas membership denial as a resource permission failure unless the service explicitly identifies invalid credentials. Explain which access is missing.
 
