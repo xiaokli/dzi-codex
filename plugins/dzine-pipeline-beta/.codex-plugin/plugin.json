@@ -8,7 +8,7 @@
     "displayName": "Dzine Pipeline Beta",
     "shortDescription": "Work with Dzine projects and canvases. Requires local token setup on first use.",
     "defaultPrompt": [
-      "Use Dzine Pipeline Beta to show my current Dzine account information with get_account."
+      "Use Dzine Pipeline Beta to show my current Dzine account information with get_account, then use list_projects to list up to 10 of my most recently updated projects, newest first."
     ]
   }
 }

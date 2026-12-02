@@ -8,7 +8,7 @@
     "displayName": "Dzine Pipeline Local",
     "shortDescription": "Connect to Dzine Pipeline on this device.",
     "defaultPrompt": [
-      "Use Dzine Pipeline Local to show my current Dzine account information with get_account."
+      "Use Dzine Pipeline Local to show my current Dzine account information with get_account, then use list_projects to list up to 10 of my most recently updated projects, newest first."
     ]
   }
 }
