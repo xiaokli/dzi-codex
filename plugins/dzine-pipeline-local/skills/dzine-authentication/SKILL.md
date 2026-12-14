@@ -5,6 +5,8 @@ description: Connect Dzine Pipeline Local on first use, or recover when its MCP 
 
 # Dzine Pipeline Local authentication
 
+Read the [Pipeline routing policy](../dzine-pipeline-context/references/pipeline-tool-routing.md) first. Use this workflow to establish or recover the MCP connection. After verifying access, resume the original request through its assigned route.
+
 ## Connect or recover
 
 Use the host's connection/authentication action for this plugin when credentials are missing, HTTP 401 is returned, or a Dzine tool explicitly reports an invalid, expired, revoked, or rejected token. Suspend dependent Dzine calls until authorization completes.

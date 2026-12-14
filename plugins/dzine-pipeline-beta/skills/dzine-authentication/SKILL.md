@@ -5,6 +5,8 @@ description: Connect Dzine Pipeline on first use, or recover when its MCP connec
 
 # Dzine Pipeline authentication
 
+Read the [Pipeline routing policy](../dzine-pipeline-context/references/pipeline-tool-routing.md) first. Use this workflow to establish or recover the MCP connection. After verifying access, resume the original request through its assigned route.
+
 When credentials are missing, HTTP 401 is returned, or a Dzine tool explicitly reports an invalid, expired, revoked, or rejected token, use the manual setup below until the service supports OAuth. Suspend dependent Dzine calls until access is verified.
 
 ## First-use setup

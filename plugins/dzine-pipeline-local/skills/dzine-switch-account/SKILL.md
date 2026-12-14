@@ -9,6 +9,8 @@ description: >
 
 # Dzine Switch Account
 
+Read the [Pipeline routing policy](../dzine-pipeline-context/references/pipeline-tool-routing.md) first. This workflow applies only to the current Codex MCP connection.
+
 ## Purpose
 
 Switch the Dzine account used by the current Codex MCP
@@ -25,8 +27,7 @@ This skill must not revoke server-side OAuth grants.
 3. Never modify credentials belonging to unrelated MCP servers.
 4. Never assume reinstalling a Plugin removes OAuth credentials.
 5. Never assume Plugin-managed MCP servers support CLI logout.
-6. Never revoke server-side authorization without a separate,
-   explicit user request.
+6. Never revoke server-side authorization as an agent action.
 7. Never claim that credentials were cleared without verification.
 8. Never silently reuse an existing session when fresh
    authentication was explicitly requested.

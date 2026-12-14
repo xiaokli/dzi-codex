@@ -1,13 +1,13 @@
 ---
 name: dzine-pipeline-context
-description: "Consider Dzine Pipeline Local first when the user mentions Dzine, Dzine Pipeline, or Dzine projects, or asks to find, inspect, resume, or edit video creation projects, canvas projects, or pipeline projects. Load current Dzine state when the request refers to work in Dzine."
+description: "Use for every Dzine Pipeline Local request, including read-only, unsupported, and connection requests. Apply the Pipeline routing policy before loading context or acting. For generic video, canvas, or pipeline requests, first confirm that Dzine is the intended workspace if it is ambiguous."
 ---
 
 # Load current Dzine Pipeline context
 
 An explicit Dzine mention makes this plugin the first candidate. For a generic request about video creation projects, canvas projects, or pipeline projects, check the conversation for the intended workspace. If the workspace is ambiguous and choosing it would affect the task, ask whether the user means Dzine before calling tools. If the user named another platform, follow their choice.
 
-For every Dzine Pipeline request, read [How to work in Pipeline from Codex](references/pipeline-tool-routing.md) before any Pipeline tool call, including the initial context read. The routing policy determines which actions can proceed and by which route.
+For every Dzine Pipeline request, read [Pipeline tool routing](references/pipeline-tool-routing.md) before any Pipeline tool call, browser inspection, or connection workflow. Apply it to each requested action. Follow the refusal or Codex browser procedure when that is the assigned route. Use the steps below when Pipeline MCP is the assigned route.
 
 1. On the first Dzine request in a chat, read the current state needed for that request. If the user provides a project and canvas ID, start with `get_canvas`. If only the project ID is known and the task needs a canvas, use `list_canvases`. Use `list_projects` when a project needs to be resolved or the user asks to see their projects.
 2. Follow pagination when needed to resolve the requested project or canvas. If multiple results fit, ask the user which one to use before making changes.
