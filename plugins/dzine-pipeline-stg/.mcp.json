@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "dzine-pipeline-stg": {
-      "type": "https",
+      "type": "http",
       "url": "https://staging.dzine.ai/ext/mcp"
     }
   }
