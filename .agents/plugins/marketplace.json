@@ -23,6 +23,16 @@
       "policy": {
         "authentication": "ON_USE"
       }
+    },
+    {
+      "name": "dzine-pipeline-stg",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dzine-pipeline-stg"
+      },
+      "policy": {
+        "authentication": "ON_USE"
+      }
     }
   ]
 }
