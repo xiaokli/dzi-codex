@@ -1,14 +1,14 @@
 {
-  "name": "dzine-pipeline-beta",
+  "name": "dzine-pipeline-stg",
   "version": "0.1.4",
   "description": "Use Dzine projects, canvases, assets, and generation tools.",
   "mcpServers": "./.mcp.json",
   "skills": "./skills/",
   "interface": {
-    "displayName": "Dzine Pipeline Beta",
+    "displayName": "Dzine Pipeline STG",
     "shortDescription": "Work with Dzine projects and canvases. Requires local token setup on first use.",
     "defaultPrompt": [
-      "Follow the Dzine Pipeline Beta context skill and its routing policy, then show my current Dzine account information and list up to 10 of my most recently updated projects, newest first."
+      "Follow the Dzine Pipeline STG context skill and its routing policy, then show my current Dzine account information and list up to 10 of my most recently updated projects, newest first."
     ]
   }
 }
